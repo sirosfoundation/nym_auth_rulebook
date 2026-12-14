@@ -21,18 +21,13 @@
     }
   ],
   "claims": {
-    "eu.europa.ec.eudi.nym_auth.1": {
-      "birth_date": {
-        "mandatory": true,
-        "value_type": "full-date",
-        "display": [{ "locale": "en-US", "name": "Date of birth" }]
-      },
-      "ssc": {
+    "eu.nym_auth.v1": {
+      "bsc": {
         "mandatory": true,
         "value_type": "bstr"
       },
       "psc": {
-        "mandatory": false,
+        "mandatory": true,
         "value_type": "bstr"
       }
     }
